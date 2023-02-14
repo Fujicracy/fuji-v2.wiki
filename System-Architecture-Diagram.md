@@ -1,4 +1,4 @@
-Diagram generated using [Surya](https://github.com/ConsenSys/surya).
+Diagram generated using Draw.io with the help of [Surya](https://github.com/ConsenSys/surya).
 
 Download image and zoom as necessary.
 
